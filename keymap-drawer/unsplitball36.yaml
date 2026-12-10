@@ -31,11 +31,11 @@ layers:
   - ',<'
   - .>
   - /?
-  - qwerty dvorak colemak
-  - {t: 半/全, h: number}
+  - {t: 🔇, h: ctrl2}
+  - {t: ↹, h: number}
   - {t: ␣, h: function}
-  - {t: ↹, h: other}
-  - {t: あ/ア, h: number}
+  - {t: 半/全, h: ctrl1}
+  - {t: ⇧↹, h: number}
   - {t: ⏎, h: function}
   dvorak:
   - /?
@@ -111,6 +111,43 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  eucalyn:
+  - Q
+  - W
+  - ',<'
+  - .>
+  - ;+
+  - M
+  - R
+  - D
+  - Y
+  - P
+  - A
+  - O
+  - E
+  - I
+  - U
+  - G
+  - T
+  - K
+  - S
+  - N
+  - Z
+  - X
+  - C
+  - V
+  - F
+  - B
+  - H
+  - J
+  - L
+  - /?
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   function:
   - ⎋
   - F2
@@ -154,63 +191,63 @@ layers:
   - 3#
   - 4$
   - 5%
-  - 1!
-  - 2"
-  - 3#
-  - {t: 4$, h: ⌘}
-  - {t: 5%, h: ⌃}
+  - ⇧1!
+  - ⇧2"
+  - ⇧3#
+  - ⇧4$
+  - ⇧5%
   - 6&
   - 7'
   - 8(
   - 9)
   - '0'
-  - 6&
-  - 7'
-  - 8(
-  - 9)
-  - {t: ':*', h: ⇧}
-  - (/)
-  - (*)
-  - (-)
-  - (+)
-  - (.)
-  - '0'
+  - ⇧6&
+  - ⇧7'
+  - ⇧8(
+  - ⇧9)
+  - :*
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - '@`'
   - '[{'
   - ']}'
-  - {t: \_, h: ⌥}
+  - \_
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held alternate}
   - {t: ▽, type: trans}
-  other:
-  - ᛒ1 ᛒ1x
-  - ᛒ2 ᛒ2x
-  - ᛒ3 ᛒ3x
-  - ᛒ4 ᛒ4x
-  - ᛒ5 ᛒ5x
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  ctrl1:
   - 🔊
+  - ←⌘
+  - ⌘ ↓
+  - ↑ ⌘
+  - ⌘→
+  - ←⌘
+  - ⌘ ↓
+  - ↑ ⌘
+  - ⌘→
+  - 🔊
+  - 🔉
   - ←⌘^
   - ←⌘⇧
   - ⇧⌘→
   - ⌃⌘→
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - ←⌘^
+  - ←⌘⇧
+  - ⇧⌘→
+  - ⌃⌘→
   - 🔉
-  - ←⌘
-  - ↑ ⌘
-  - ⌘ ↓
-  - ⌘→
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - ''
   - ''
   - ''
@@ -220,6 +257,43 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  ctrl2:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - BT CLR
+  - {t: qwerty, h: toggle}
+  - {t: dvorak, h: toggle}
+  - {t: colemak, h: toggle}
+  - {t: eucalyn, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
@@ -265,5 +339,3 @@ combos:
   k: ^⌥
 - p: [10, 11, 12, 13]
   k: ^⇧⌥
-- p: [13, 16]
-  k: asdf;lkj
